@@ -16,15 +16,6 @@ jobs:
     steps:
       - name: Checkout mobile project
         uses: actions/checkout@v4
-      - name: Checkout desktop core library
-        uses: actions/checkout@v4
-        with:
-          repository: eliyasande65-lang/glorify
-          path: desktop-source
-      - name: Copy shared GLORIFY core
-        run: |
-          mkdir -p glorify
-          cp -r desktop-source/glorify/core glorify/core
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
