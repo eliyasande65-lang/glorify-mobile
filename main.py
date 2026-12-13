@@ -1,4 +1,4 @@
-from mobile_main import GlorifyMobile
+from mobile_main import GlorifyApp
 
-if __name__ == "__main__":
-    GlorifyMobile().run()
+if __name__ == '__main__':
+    GlorifyApp().run()
