@@ -6,7 +6,7 @@ source.dir = .
 source.include_exts = py,png,jpg,jpeg,kv,atlas,json
 source.include_patterns = assets/*
 source.exclude_dirs = .git,.github,dist,build,bin,.buildozer,__pycache__
-version = 2.0.0
+version = 2.1.0
 requirements = python3,kivy==2.3.0,pyjnius,android
 orientation = portrait
 fullscreen = 0
